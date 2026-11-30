@@ -4,7 +4,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useParams, useLocation } from "react-router";
 import api from "@/app/api/apislice";
 import FormGenerator from "@/components/shared/Formgenerator";
-import { buildMultipartFormData } from "@/components/shared/formutils";
+import { buildMultipartFormData } from "@/components/shared/Formutils";
 
 const fetchMember = async (id) => (await api.get(`/members/${id}`)).data?.data;
 const fetchRoles = async () => (await api.get("/roles")).data?.data ?? [];

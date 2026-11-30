@@ -3,8 +3,8 @@ import { Users, Save } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { useParams, useLocation } from "react-router";
 import api from "@/app/api/apislice";
-import FormGenerator from "@/components/shared/FormGenerator";
-import { buildMultipartFormData } from "@/components/shared/formUtils";
+import FormGenerator from "@/components/shared/Formgenerator";
+import { buildMultipartFormData } from "@/components/shared/formutils";
 
 const fetchMember = async (id) => (await api.get(`/members/${id}`)).data?.data;
 const fetchRoles = async () => (await api.get("/roles")).data?.data ?? [];

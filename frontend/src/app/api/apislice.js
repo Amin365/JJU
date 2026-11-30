@@ -7,7 +7,7 @@ const API_URL = import.meta.env.PROD
 
 
 const api = axios.create({
-  baseURL: Api_URL,
+  baseURL: API_URL,
   timeout: 15000,
   headers: {
     "Content-Type": "application/json",
